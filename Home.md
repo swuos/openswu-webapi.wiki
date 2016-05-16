@@ -3,8 +3,8 @@
 我们有很多独立的功能模块：
 
 - [成绩查询模块](https://github.com/swuos/openswu-webapi/wiki/Grade)
-- **课表查询模块**
-- [失物招领模块](https://github.com/swuos/openswu-webapi/wiki/LostFound)
+- [课表查询模块](https://github.com/swuos/openswu-webapi/wiki/schudule)
+- [失物招领模块]()
 - **图书馆信息查询模块**
 - **swu-wifi功能模块**
 - **校园卡功能模块**

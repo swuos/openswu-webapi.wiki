@@ -5,7 +5,8 @@
 - [成绩查询模块](https://github.com/swuos/openswu-webapi/wiki/Grade)
 - [课表查询模块](https://github.com/swuos/openswu-webapi/wiki/schudule)
 - [反馈提交模块](https://github.com/swuos/openswu-webapi/wiki/reportIssue)
-- [失物招领模块]()
+- [定时退网模块](https://github.com/swuos/openswu-webapi/wiki/QuitNet)
+- **失物招领模块**
 - **图书馆信息查询模块**
 - **swu-wifi功能模块**
 - **校园卡功能模块**
@@ -32,3 +33,5 @@
 如上所示，使用者可以调用`SecurityFilter`的对象的`filter()`方法来实现一个Basic方式的认证。该方法需要传入一个`ContainerRequest`的对象，我们可以通过`@context`注解来注入，如上代码所示。
 
 认证的用户名和密码在`SecurityFilter`类中很显眼的位置设置，使用者可以随意修改。非常显然，如果服务器设置了认证，想要调用以上功能模块的API，Basic认证在每一次请求中都是必不可少的。
+
+本系统初始的认证方式中，username为opensource，password为freedom。

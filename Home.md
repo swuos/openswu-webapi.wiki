@@ -6,7 +6,8 @@
 - [课表查询模块](https://github.com/swuos/openswu-webapi/wiki/schudule)
 - [反馈提交模块](https://github.com/swuos/openswu-webapi/wiki/reportIssue)
 - [定时退网模块](https://github.com/swuos/openswu-webapi/wiki/QuitNet)
-- **失物招领模块**
+- [失物招领模块](https://github.com/swuos/openswu-webapi/wiki/LostFound)
+- [个人信息查询模块](https://github.com/swuos/openswu-webapi/wiki/Info)
 - **图书馆信息查询模块**
 - **swu-wifi功能模块**
 - **校园卡功能模块**

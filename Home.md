@@ -1,5 +1,5 @@
 ## API 文档
------------
+
 我们有很多独立的功能模块：
 
 - [成绩查询模块](https://github.com/swuos/openswu-webapi/wiki/grade)
@@ -9,7 +9,7 @@
 - [失物招领模块](https://github.com/swuos/openswu-webapi/wiki/lostfound)
 - [个人信息查询模块](https://github.com/swuos/openswu-webapi/wiki/info)
 - [校园卡功能模块](https://github.com/swuos/openswu-webapi/wiki/ecard)
-- **图书馆信息查询模块**
+- [图书馆信息查询模块](https://github.com/swuos/openswu-webapi/wiki/library)
 
 ### 关于认证
 

@@ -87,3 +87,46 @@
 |cardSerialNumber|卡序列号。学校在生成校园卡号时系统自动生成的某种序列号|
 
 当发生错误时，错误的详细消息会以合理的形式传出。
+
+## 2.校园卡消费记录最新页查询
+请求格式：
+
+    {
+        "cardno":"xxxxxxxxxxxxx",
+        "password":"xxxxxx",
+        "firstPage":true(1)
+    }
+
+|参数|说明|
+|---|---|
+|cardno|校园卡账号|
+|password|校园卡密码。默认英文身份证号后六位|
+|firstPage|是否仅查询最新页。省略或将该参数置为false或0为查询所有记录。true或1则此次查询为查询最新页的参数|
+
+响应格式:
+
+
+    [
+        {
+            "time": "2016-8-24 18:25:47",
+            "type": "消费",
+            "frequency": "1981",
+            "moneyBeforeTrade": "11.81",
+            "tradeMoney": "1",
+            "moneyAfterTrad": "10.81",
+            "place": "教工食堂4号机"
+        },
+        {
+            ……
+        }
+    ]
+
+|参数|说明|
+|---|---|
+|time|交易时间|
+|type|交易类型|
+|frequency|交易次数|
+|moneyBeforeTrade|交易前金额|
+|tradeMoney|交易金额|
+|moneyAfterTrad|交易后金额|
+|place|交易地点|

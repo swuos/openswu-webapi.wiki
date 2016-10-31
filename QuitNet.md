@@ -1,5 +1,7 @@
 ## 定时退网模块
 
+> 请求路径：http://opensource.desu.pub/openswu/quitnet
+
 ### 0. 查询信息
 请求格式：
 

@@ -1,5 +1,7 @@
 ## 图书馆信息查询模块
 
+> 请求路径：见下文
+
 ## 0.借阅信息
 
 > URL : http://ip:port/openswu/library/borrowInfo

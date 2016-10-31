@@ -1,5 +1,7 @@
 ## 成绩查询模块
 
+> 请求路径：http://opensource.desu.pub/openswu/grade
+
 ## 0.成绩查询
 请求格式：
 

@@ -1,5 +1,7 @@
 ## 课表查询模块
 
+> 请求路径：http://opensource.desu.pub/openswu/schedule
+
 ### 0. 查询：
 请求格式：
 

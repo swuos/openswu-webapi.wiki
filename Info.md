@@ -1,5 +1,7 @@
 ## 个人信息查询模块
 
+> 请求路径：http://opensource.desu.pub/openswu/info
+
 ## 0. 查询信息
 请求格式：
 

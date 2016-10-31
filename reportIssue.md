@@ -1,5 +1,7 @@
 ## 反馈提交模块
 
+> 请求路径：http://opensource.desu.pub/openswu/reportIssue
+
 ### 0. 提交反馈：
 请求格式：
 
